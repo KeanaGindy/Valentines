@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Valentine?</title>
+    <link rel="stylesheet" href="valentine.css" />
+  </head>
+
+  <body>
+    <!-- Main Screen -->
+    <main class="scene" id="scene">
+      <h1 class="title">Will you be my Valentine?</h1>
+      <p class="subtitle">I triple dawg dare you to say no</p>
+
+      <div class="btn-row" id="btnRow">
+        <!-- YES -->
+        <button class="img-btn yes" id="yesBtn" aria-label="Yes">
+          <img src="button1Yes.png" alt="YES" draggable="false" />
+        </button>
+
+        <!-- NO -->
+        <button class="img-btn no" id="noBtn" aria-label="No">
+          <img src="button2No.png" alt="NO" draggable="false" />
+        </button>
+      </div>
+    </main>
+
+    <!-- Fireworks container -->
+    <div id="fx-layer" class="fx-layer" aria-hidden="true"></div>
+
+    <!-- Next Screen (after YES) -->
+    <section class="next-screen" id="nextScreen" aria-hidden="true">
+      <div class="next-card">
+        <h2>💖 YAY 💖</h2>
+        <p>You just made Keacat very happy.</p>
+        <button class="continue-btn" id="continueBtn">Continue →</button>
+      </div>
+    </section>
+
+    <!-- Final Date Screen -->
+    <section class="date-screen" id="dateScreen" aria-hidden="true">
+        <div class="date-card">
+            <img src="potato_pickle_dinner.png" alt="Date night" class="date-img" />
+            <p class="date-text">See you at date night potato 🥔💖</p>
+        </div>
+    </section>
+
+    <script src="valentine.js"></script>
+  </body>
+</html>
